@@ -57,7 +57,7 @@ These DLC packs are optional and are not included with the recompilation. If you
 ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 <p align="center">
-<strong>Recommended Installation:</strong> Install via RecompLauncher's Catalog via Easy Setup. Just search for Call of Duty 3 (Xbox 360) in the Catalog, click Easy Setup, then select the game file and the update file from your local folder. Done! 
+<strong>Recommended Installation:</strong> Install via RecompLauncher's Catalog via Easy Setup. Just search for Call of Duty 3 (Xbox 360) in the Catalog, click Install, then click Easy Setup, then select the game file and the update file from your local folder. Done! 
 </p>
 
 <p align="center"><a href="https://recomplauncher.com/game/call-of-duty-3-xbox-360-recompilation"><strong>View Call of Duty 3 on RecompLauncher</strong></a></p>

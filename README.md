@@ -42,7 +42,7 @@ The original Xbox 360 release of Call of Duty 3 received two downloadable map pa
 - Bravo Map Pack 
 - Champs Bonus Map
 
-These DLC packs are optional and are not included with the recompilation. If you have a lawfully acquired copy of a DLC pack, you can add it to the DLC folder in order for it to appear in-game. Click Open DLC Folder in RecompLauncher's game settings for The Outfit. No DLC is required to play the base game.
+These DLC packs are optional and are not included with the recompilation. If you have a lawfully acquired copy of a DLC pack, you can add it to the DLC folder in order for it to appear in-game. Click Open DLC Folder in RecompLauncher's game settings for Call of Duty 3. No DLC is required to play the base game.
 
 ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 

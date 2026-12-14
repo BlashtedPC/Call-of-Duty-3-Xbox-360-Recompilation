@@ -1,4 +1,4 @@
-<h1 align="center">Call of Duty 3 (2006) Xbox 360 Recompilation (Beta)</h1>
+<h1 align="center">Call of Duty 3 (2006) Xbox 360 Recompilation</h1>
 
 <p align="center">
 <img src="https://github.com/BlashtedPC/Call-of-Duty-3-2006-Xbox-360-Recompilation/blob/main/Call%20of%20Duty%203%20Title%20Image.jpg" alt="Call of Duty 3 Title Image" width="200">

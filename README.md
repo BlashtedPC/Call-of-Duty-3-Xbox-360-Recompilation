@@ -68,7 +68,7 @@ These DLC packs are optional and are not included with the recompilation. If you
 ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 <p align="center">
-If you do not wish to use RecompLauncher, simply download the latest release manually and extract the ZIP to where your game file and update file are. You can then run the <code>call_of_duty_3_prepare.exe</code> directly on your own without the need for RecompLauncher, in order to recompile the game. You can then play the gaming using the <code>call_of_duty_3.exe</code> in the folder. Please note that this method is less feature rich and it is recommended to use RecompLauncher instead. RecompLauncher offers the definitive experience for Call of Duty 3. 
+If you prefer to play without RecompLauncher, download the latest Windows ZIP from Releases and extract it. Open the extracted folder, double-click <code>Start Call of Duty 3.cmd</code>, and select your own Xbox 360 copy of Call of Duty 3 and Title Update #3. If any required build tools are missing, setup will ask whether to install them. Once the game finishes building, click <strong>OK</strong> to play. For future sessions, use the <strong>Call of Duty 3 (2006)</strong> desktop shortcut that setup creates, or double-click <code>Start Call of Duty 3.cmd</code> again. Both launch the game and handle standalone updates. Keep the extracted folder in place so the shortcut can find it. RecompLauncher is still recommended for the easiest setup experience.
 </p>
 
 ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------

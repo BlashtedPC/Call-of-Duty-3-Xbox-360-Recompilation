@@ -14,7 +14,7 @@
 
 <h2 align="center">RexLiveless, Multiplayer, Leaderboards, and Achievements</h2>
 
-- The **RexLiveless Guide** brings back customizable profiles and gamerpics, friends lists, messaging, notifications, game invites, auto sign-in, and customizable Guide themes.
+- The **RexLiveless Guide** brings back customizable profiles and gamerpics, friends lists, messaging, notifications, game invites, auto sign-in, and customizable Guide themes. Open **Friends** and **Achievements** directly from Call of Duty 3’s menus or via the Guide. Press the tilde key (`~`) or your controller’s **Guide** button to open the **RexLiveless Guide**. You can change the keyboard shortcut in **Keyboard & Mouse → RexLiveless Guide**.
 - Fight through the Normandy breakout in the single-player campaign, play with up to 4 players in split-screen, or take the fight online with up to 24 players. Host custom matches or join ranked and casual lobbies across six modes: Battle, Team Battle, War, Headquarters, Capture the Flag, and Single Flag Capture the Flag.
 - Compare scores with friends and see where you rank on the worldwide leaderboards through RexLiveless and RecompLauncher integration.
 - Unlock the original Call of Duty 3 achievements through RexLiveless and RecompLauncher.

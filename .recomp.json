@@ -1,0 +1,40 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "Call of Duty 3",
+  "system": "Xbox 360",
+  "type": "recomp",
+  "project": "Call of Duty 3 (2006) Xbox 360 Recompilation",
+  "status": "in-progress",
+  "targets": [
+    "Windows"
+  ],
+  "toolchain": "ReXGlue",
+  "approach": "Static recompilation of the Xbox 360 retail disc version.",
+  "original": {
+    "files": [
+      {
+        "name": "Title Update #3 matching the game region and media version"
+      }
+    ]
+  },
+  "launchers": [
+    {
+      "path": "recomplauncher.json",
+      "in": "repo",
+      "format": "RecompLauncher"
+    }
+  ],
+  "maintainers": [
+    {
+      "name": "BlashtedPC",
+      "link": "https://github.com/BlashtedPC"
+    }
+  ],
+  "links": [
+    {
+      "label": "Project",
+      "url": "https://github.com/BlashtedPC/Call-of-Duty-3-Xbox-360-Recompilation"
+    }
+  ],
+  "notes": "Requires an already-readable default.xex supplied by the player from their own Xbox 360 copy, plus the matching Title Update #3."
+}

@@ -21,12 +21,10 @@
 - Fight through the Normandy breakout in the single-player campaign, play with up to 4 players in split-screen, or take the fight online with up to 24 players. Host custom matches or join ranked and casual lobbies across six modes: Battle, Team Battle, War, Headquarters, Capture the Flag, and Single Flag Capture the Flag.
 - Compare scores with friends and see where you rank on the worldwide leaderboards through RexLiveless and RecompLauncher integration.
 - Unlock the original Call of Duty 3 achievements through RexLiveless and RecompLauncher.
-
 - Open **Social → Recent Players** to find people from recent online matches. In **Games & Apps → Progression**, see your match record, ranked placement when available, achievement progress, and **Total Time Played**. Playtime is displayed in minutes before the first hour, then in hours.
-- Click an achievement toast or press your controller’s **Guide** button while it’s visible to open the exact achievement in the Guide.
-- Update to the current compatible build before joining online matches. An online update requirement does not block offline play.
 - **Cross-platform play and cross-saves:** Play together and continue supported saves on compatible platforms as ports become available. This beta is Windows-only and does not connect to Xbox 360 consoles.
-- **Streamer Mode** hides private messages, invites, and lobby details. The **OBS overlay** shows only public match information. **Discord Rich Presence** and **Join Game** are opt-in. 
+- **Streamer Mode** hides private messages, invites, and lobby details. The **OBS overlay** shows only public match information. 
+- **Discord Rich Presence** and **Join Game** are on by default. Show when you’re fighting through the Normandy campaign, playing split-screen, or competing online. Friends can join eligible public lobbies from Discord. Either feature can be turned off in Game Settings.
 - Take on rotating weekend challenges **Friday, Saturday, and Sunday, from 6 p.m. to midnight local time**. Seasonal challenges run all week and follow the season for your selected hemisphere. Finish multiplayer matches, play the featured mode, or work toward a season-long objective. Weekend rewards include unit emblems and profile badges. Seasonal challenges have larger goals and can unlock an enamel campaign badge and matching nameplate.
 - Progress from level 1 to 100 and show your level next to your name in multiplayer lobbies.
 - Reach level 100 to advance to the next Prestige and start again at level 1 without losing any unlocks. Each of the 10 Prestige ranks unlocks its own emblem and nameplate. Reach level 100 at Prestige 10 to earn **Master Prestige**, with the **Allied Command** diamond nameplate and an exclusive emblem.

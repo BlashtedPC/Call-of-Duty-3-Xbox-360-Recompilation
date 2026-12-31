@@ -1,0 +1,168 @@
+{
+  "size": 10013,
+  "modified": 1798682076,
+  "sha256": "bdf2f826371008dc3345385396a0ec5c6d23807062c7e7b3893bf91dae5f6f33",
+  "table": {
+    "title_id": "415607E1",
+    "achievements": [
+      {
+        "id": 6,
+        "title": "Basic Training",
+        "description": "Complete the basic training in the beginning of Saint Lo.",
+        "gamerscore": 5
+      },
+      {
+        "id": 7,
+        "title": "American Infantryman",
+        "description": "Complete two missions as an American soldier.",
+        "gamerscore": 20
+      },
+      {
+        "id": 8,
+        "title": "British Commando",
+        "description": "Complete two missions as a British soldier.",
+        "gamerscore": 20
+      },
+      {
+        "id": 9,
+        "title": "Canadian Highlander",
+        "description": "Complete two missions as a Canadian soldier.",
+        "gamerscore": 10
+      },
+      {
+        "id": 10,
+        "title": "Polish Tanker",
+        "description": "Complete two missions as a Polish soldier.",
+        "gamerscore": 15
+      },
+      {
+        "id": 14,
+        "title": "Won the War",
+        "description": "Complete the single player campaign on any difficulty setting.",
+        "gamerscore": 80
+      },
+      {
+        "id": 20,
+        "title": "Hot Potato",
+        "description": "Pick up and return 5 live grenades.",
+        "gamerscore": 25
+      },
+      {
+        "id": 21,
+        "title": "Rifleman",
+        "description": "Complete a mission by firing only bolt action rifles.  Melee attacks don't count.",
+        "gamerscore": 15
+      },
+      {
+        "id": 25,
+        "title": "Assault Trooper",
+        "description": "Complete a mission by firing only assault rifles. Melee attacks don't count.",
+        "gamerscore": 15
+      },
+      {
+        "id": 26,
+        "title": "Battlefield Scavenger",
+        "description": "Complete a mission by firing only German weapons.  Melee attacks don't count.",
+        "gamerscore": 15
+      },
+      {
+        "id": 27,
+        "title": "Purple Heart",
+        "description": "Die and retry 20 times during a mission.",
+        "gamerscore": 5
+      },
+      {
+        "id": 28,
+        "title": "Still Ticking",
+        "description": "Complete a mission without dying or using checkpoints.",
+        "gamerscore": 30
+      },
+      {
+        "id": 29,
+        "title": "Allergic to Bullets",
+        "description": "Avoid getting hit more than 30 times during a mission.",
+        "gamerscore": 25
+      },
+      {
+        "id": 37,
+        "title": "Conservationist",
+        "description": "Complete a mission using less than 300 rounds of ammunition.",
+        "gamerscore": 20
+      },
+      {
+        "id": 38,
+        "title": "Big Air",
+        "description": "EXTREME!  Found a big jump and caught some air!",
+        "gamerscore": 25
+      },
+      {
+        "id": 40,
+        "title": "Close Quarter Combatant",
+        "description": "Complete a mission without firing a round. Player can make use of melee attacks and hand grenades.",
+        "gamerscore": 100
+      },
+      {
+        "id": 52,
+        "title": "Grizzled Veteran",
+        "description": "Complete the Single Player Campaign on Veteran difficulty.",
+        "gamerscore": 150
+      },
+      {
+        "id": 53,
+        "title": "Supply Officer",
+        "description": "Supply ammunition to at least 20 friendly soldiers in a single ranked match.\r\n(Multiplayer)",
+        "gamerscore": 15
+      },
+      {
+        "id": 54,
+        "title": "Doc",
+        "description": "Revive 10 of your teammates in a ranked match without getting a teamkill.\r\n(Multiplayer)",
+        "gamerscore": 30
+      },
+      {
+        "id": 55,
+        "title": "A War Hero",
+        "description": "Capture the final objective in the game mode War. Must be a ranked match.\r\n(Multiplayer)",
+        "gamerscore": 30
+      },
+      {
+        "id": 56,
+        "title": "Victory Medal",
+        "description": "Be the player with the highest score and on the winning team in a ranked match.\r\n(Multiplayer)",
+        "gamerscore": 30
+      },
+      {
+        "id": 60,
+        "title": "Lieutenant",
+        "description": "Receive 200 total points in ranked matches.\r\n(Multiplayer)",
+        "gamerscore": 20
+      },
+      {
+        "id": 63,
+        "title": "Captain",
+        "description": "Receive 2000 total points in ranked matches.\r\n(Multiplayer)",
+        "gamerscore": 40
+      },
+      {
+        "id": 66,
+        "title": "Major",
+        "description": "Receive 8000 total points in ranked matches.\r\n(Multiplayer)",
+        "gamerscore": 60
+      },
+      {
+        "id": 68,
+        "title": "Colonel",
+        "description": "Receive 20000 total points in ranked matches.\r\n(Multiplayer)",
+        "gamerscore": 80
+      },
+      {
+        "id": 72,
+        "title": "General",
+        "description": "Receive 40000 total points in ranked matches.\r\n(Multiplayer)",
+        "gamerscore": 120
+      }
+    ]
+  },
+  "error": null,
+  "metadata_source": "owned RexGlue-extracted title metadata"
+}

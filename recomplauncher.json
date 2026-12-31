@@ -76,49 +76,930 @@
   ],
   "settings": [
     {
-      "id": "fullscreen",
-      "label": "Fullscreen",
+      "id": "language",
+      "label": "Language",
       "group": "Display",
-      "in": "main",
+      "choices": [
+        {
+          "label": "System language",
+          "set": {
+            "cod3/language": "\"system\""
+          }
+        },
+        {
+          "label": "English",
+          "set": {
+            "cod3/language": "\"en\""
+          }
+        },
+        {
+          "label": "Japanese",
+          "set": {
+            "cod3/language": "\"ja\""
+          }
+        },
+        {
+          "label": "Deutsch",
+          "set": {
+            "cod3/language": "\"de\""
+          }
+        },
+        {
+          "label": "Français",
+          "set": {
+            "cod3/language": "\"fr\""
+          }
+        },
+        {
+          "label": "Español",
+          "set": {
+            "cod3/language": "\"es\""
+          }
+        },
+        {
+          "label": "Italiano",
+          "set": {
+            "cod3/language": "\"it\""
+          }
+        },
+        {
+          "label": "Korean",
+          "set": {
+            "cod3/language": "\"ko\""
+          }
+        },
+        {
+          "label": "Português",
+          "set": {
+            "cod3/language": "\"pt\""
+          }
+        },
+        {
+          "label": "Chinese",
+          "set": {
+            "cod3/language": "\"zh\""
+          }
+        },
+        {
+          "label": "Turkish",
+          "set": {
+            "cod3/language": "\"tr\""
+          }
+        },
+        {
+          "label": "Vietnamese",
+          "set": {
+            "cod3/language": "\"vi\""
+          }
+        },
+        {
+          "label": "Russian",
+          "set": {
+            "cod3/language": "\"ru\""
+          }
+        },
+        {
+          "label": "Arabic",
+          "set": {
+            "cod3/language": "\"ar\""
+          }
+        },
+        {
+          "label": "Thai",
+          "set": {
+            "cod3/language": "\"th\""
+          }
+        },
+        {
+          "label": "Polish",
+          "set": {
+            "cod3/language": "\"pl\""
+          }
+        },
+        {
+          "label": "Traditional Chinese",
+          "set": {
+            "cod3/language": "\"zht\""
+          }
+        },
+        {
+          "label": "Indonesian",
+          "set": {
+            "cod3/language": "\"id\""
+          }
+        },
+        {
+          "label": "Dutch",
+          "set": {
+            "cod3/language": "\"nl\""
+          }
+        },
+        {
+          "label": "mr",
+          "set": {
+            "cod3/language": "\"hi\""
+          }
+        },
+        {
+          "label": "Swedish",
+          "set": {
+            "cod3/language": "\"sv\""
+          }
+        },
+        {
+          "label": "Czech",
+          "set": {
+            "cod3/language": "\"cs\""
+          }
+        },
+        {
+          "label": "Ukrainian",
+          "set": {
+            "cod3/language": "\"uk\""
+          }
+        },
+        {
+          "label": "Danish",
+          "set": {
+            "cod3/language": "\"da\""
+          }
+        },
+        {
+          "label": "Norwegian",
+          "set": {
+            "cod3/language": "\"nb\""
+          }
+        },
+        {
+          "label": "Finnish",
+          "set": {
+            "cod3/language": "\"fi\""
+          }
+        },
+        {
+          "label": "Hungarian",
+          "set": {
+            "cod3/language": "\"hu\""
+          }
+        },
+        {
+          "label": "Romanian",
+          "set": {
+            "cod3/language": "\"ro\""
+          }
+        },
+        {
+          "label": "Greek",
+          "set": {
+            "cod3/language": "\"el\""
+          }
+        },
+        {
+          "label": "Hebrew",
+          "set": {
+            "cod3/language": "\"he\""
+          }
+        },
+        {
+          "label": "Persian",
+          "set": {
+            "cod3/language": "\"fa\""
+          }
+        },
+        {
+          "label": "Bengali",
+          "set": {
+            "cod3/language": "\"bn\""
+          }
+        },
+        {
+          "label": "Malay",
+          "set": {
+            "cod3/language": "\"ms\""
+          }
+        },
+        {
+          "label": "Filipino",
+          "set": {
+            "cod3/language": "\"fil\""
+          }
+        },
+        {
+          "label": "Slovak",
+          "set": {
+            "cod3/language": "\"sk\""
+          }
+        },
+        {
+          "label": "Bulgarian",
+          "set": {
+            "cod3/language": "\"bg\""
+          }
+        },
+        {
+          "label": "Croatian",
+          "set": {
+            "cod3/language": "\"hr\""
+          }
+        },
+        {
+          "label": "Serbian",
+          "set": {
+            "cod3/language": "\"sr\""
+          }
+        },
+        {
+          "label": "Urdu",
+          "set": {
+            "cod3/language": "\"ur\""
+          }
+        },
+        {
+          "label": "Tamil",
+          "set": {
+            "cod3/language": "\"ta\""
+          }
+        },
+        {
+          "label": "Lithuanian",
+          "set": {
+            "cod3/language": "\"lt\""
+          }
+        },
+        {
+          "label": "Latvian",
+          "set": {
+            "cod3/language": "\"lv\""
+          }
+        },
+        {
+          "label": "Estonian",
+          "set": {
+            "cod3/language": "\"et\""
+          }
+        },
+        {
+          "label": "Slovenian",
+          "set": {
+            "cod3/language": "\"sl\""
+          }
+        },
+        {
+          "label": "Catalan",
+          "set": {
+            "cod3/language": "\"ca\""
+          }
+        },
+        {
+          "label": "Icelandic",
+          "set": {
+            "cod3/language": "\"is\""
+          }
+        },
+        {
+          "label": "Marathi",
+          "set": {
+            "cod3/language": "\"mr\""
+          }
+        },
+        {
+          "label": "Afrikaans",
+          "set": {
+            "cod3/language": "\"af\""
+          }
+        },
+        {
+          "label": "Telugu",
+          "set": {
+            "cod3/language": "\"te\""
+          }
+        },
+        {
+          "label": "Punjabi",
+          "set": {
+            "cod3/language": "\"pa\""
+          }
+        },
+        {
+          "label": "Gujarati",
+          "set": {
+            "cod3/language": "\"gu\""
+          }
+        },
+        {
+          "label": "Kannada",
+          "set": {
+            "cod3/language": "\"kn\""
+          }
+        },
+        {
+          "label": "Malayalam",
+          "set": {
+            "cod3/language": "\"ml\""
+          }
+        },
+        {
+          "label": "Swahili",
+          "set": {
+            "cod3/language": "\"sw\""
+          }
+        },
+        {
+          "label": "Amharic",
+          "set": {
+            "cod3/language": "\"am\""
+          }
+        },
+        {
+          "label": "Hausa",
+          "set": {
+            "cod3/language": "\"ha\""
+          }
+        },
+        {
+          "label": "Burmese",
+          "set": {
+            "cod3/language": "\"my\""
+          }
+        },
+        {
+          "label": "Khmer",
+          "set": {
+            "cod3/language": "\"km\""
+          }
+        },
+        {
+          "label": "Javanese",
+          "set": {
+            "cod3/language": "\"jv\""
+          }
+        },
+        {
+          "label": "Pashto",
+          "set": {
+            "cod3/language": "\"ps\""
+          }
+        },
+        {
+          "label": "Uzbek",
+          "set": {
+            "cod3/language": "\"uz\""
+          }
+        }
+      ],
+      "defaults": {
+        "cod3/language": "\"system\""
+      },
+      "help": "The RexLiveless Guide's language. The game's own text stays English where it has no translation."
+    },
+    {
+      "id": "window_mode",
+      "label": "Window mode",
+      "group": "Display",
+      "choices": [
+        {
+          "label": "Fullscreen",
+          "set": {
+            "ui/fullscreen": "true",
+            "ui/fullscreen_exclusive": "true"
+          }
+        },
+        {
+          "label": "Borderless",
+          "set": {
+            "ui/fullscreen": "true",
+            "ui/fullscreen_exclusive": "false"
+          }
+        },
+        {
+          "label": "Windowed",
+          "set": {
+            "ui/fullscreen": "false",
+            "ui/fullscreen_exclusive": "false"
+          }
+        }
+      ],
+      "defaults": {
+        "ui/fullscreen": "true",
+        "ui/fullscreen_exclusive": "false"
+      }
+    },
+    {
+      "id": "monitor",
+      "label": "Monitor",
+      "group": "Display",
+      "choices": [
+        {
+          "label": "Default",
+          "set": {
+            "ui/monitor": "0"
+          }
+        },
+        {
+          "label": "1",
+          "set": {
+            "ui/monitor": "1"
+          }
+        },
+        {
+          "label": "2",
+          "set": {
+            "ui/monitor": "2"
+          }
+        },
+        {
+          "label": "3",
+          "set": {
+            "ui/monitor": "3"
+          }
+        },
+        {
+          "label": "4",
+          "set": {
+            "ui/monitor": "4"
+          }
+        }
+      ],
+      "defaults": {
+        "ui/monitor": "0"
+      }
+    },
+    {
+      "id": "skip_intro",
+      "label": "Skip intro videos",
+      "group": "Display",
       "choices": [
         {
           "label": "Off",
           "set": {
-            "fullscreen": "false"
+            "cod3/skip_intro": "false"
           }
         },
         {
           "label": "On",
           "set": {
-            "fullscreen": "true"
+            "cod3/skip_intro": "true"
           }
         }
       ],
       "defaults": {
-        "fullscreen": "false"
+        "cod3/skip_intro": "false"
       }
     },
     {
       "id": "vsync",
       "label": "VSync",
       "group": "Display",
-      "in": "main",
       "choices": [
         {
           "label": "Off",
           "set": {
-            "vsync": "false"
+            "gpu/vsync": "false"
           }
         },
         {
           "label": "On",
           "set": {
-            "vsync": "true"
+            "gpu/vsync": "true"
           }
         }
       ],
       "defaults": {
-        "vsync": "true"
+        "gpu/vsync": "true"
+      }
+    },
+    {
+      "id": "fxaa",
+      "label": "FXAA",
+      "group": "Graphics",
+      "choices": [
+        {
+          "label": "Off",
+          "set": {
+            "gpu.xenos/swap_post_effect": "\"none\""
+          }
+        },
+        {
+          "label": "Standard",
+          "set": {
+            "gpu.xenos/swap_post_effect": "\"fxaa\""
+          }
+        }
+      ],
+      "defaults": {
+        "gpu.xenos/swap_post_effect": "\"none\""
+      }
+    },
+    {
+      "id": "anisotropic",
+      "label": "Anisotropic filtering",
+      "group": "Display",
+      "choices": [
+        {
+          "label": "Off",
+          "set": {
+            "gpu/anisotropic_override": "0"
+          }
+        },
+        {
+          "label": "2x",
+          "set": {
+            "gpu/anisotropic_override": "2"
+          }
+        },
+        {
+          "label": "4x",
+          "set": {
+            "gpu/anisotropic_override": "3"
+          }
+        },
+        {
+          "label": "8x",
+          "set": {
+            "gpu/anisotropic_override": "4"
+          }
+        },
+        {
+          "label": "16x",
+          "set": {
+            "gpu/anisotropic_override": "5"
+          }
+        }
+      ],
+      "defaults": {
+        "gpu/anisotropic_override": "3"
+      }
+    },
+    {
+      "id": "renderer",
+      "label": "Renderer",
+      "group": "Graphics",
+      "choices": [
+        {
+          "label": "DirectX 12",
+          "set": {
+            "gpu/driver": "\"d3d12\""
+          }
+        },
+        {
+          "label": "Vulkan",
+          "set": {
+            "gpu/driver": "\"vulkan\""
+          }
+        }
+      ],
+      "defaults": {
+        "gpu/driver": "\"d3d12\""
+      }
+    },
+    {
+      "id": "streamer_mode",
+      "label": "Hide Notifications",
+      "group": "Privacy",
+      "choices": [
+        {
+          "label": "Off",
+          "set": {
+            "rexliveless/streamer_mode": "false"
+          }
+        },
+        {
+          "label": "On",
+          "set": {
+            "rexliveless/streamer_mode": "true"
+          }
+        }
+      ],
+      "defaults": {
+        "rexliveless/streamer_mode": "false"
+      }
+    },
+    {
+      "id": "mute",
+      "label": "Mute audio",
+      "group": "Audio",
+      "choices": [
+        {
+          "label": "Off",
+          "set": {
+            "apu/mute": "false"
+          }
+        },
+        {
+          "label": "On",
+          "set": {
+            "apu/mute": "true"
+          }
+        }
+      ],
+      "defaults": {
+        "apu/mute": "false"
+      }
+    },
+    {
+      "id": "vibration",
+      "label": "Controller vibration",
+      "group": "Controls",
+      "choices": [
+        {
+          "label": "Off",
+          "set": {
+            "hid/vibration": "false"
+          }
+        },
+        {
+          "label": "On",
+          "set": {
+            "hid/vibration": "true"
+          }
+        }
+      ],
+      "defaults": {
+        "hid/vibration": "true"
+      }
+    },
+    {
+      "id": "left_deadzone",
+      "label": "Controller left-stick deadzone",
+      "group": "Controls",
+      "choices": [
+        {
+          "label": "Off",
+          "set": {
+            "hid/left_stick_deadzone": "0.0"
+          }
+        },
+        {
+          "label": "5%",
+          "set": {
+            "hid/left_stick_deadzone": "0.05"
+          }
+        },
+        {
+          "label": "10%",
+          "set": {
+            "hid/left_stick_deadzone": "0.1"
+          }
+        },
+        {
+          "label": "15%",
+          "set": {
+            "hid/left_stick_deadzone": "0.15"
+          }
+        },
+        {
+          "label": "20%",
+          "set": {
+            "hid/left_stick_deadzone": "0.2"
+          }
+        },
+        {
+          "label": "25%",
+          "set": {
+            "hid/left_stick_deadzone": "0.25"
+          }
+        },
+        {
+          "label": "30%",
+          "set": {
+            "hid/left_stick_deadzone": "0.3"
+          }
+        }
+      ],
+      "defaults": {
+        "hid/left_stick_deadzone": "0.0"
+      }
+    },
+    {
+      "id": "right_deadzone",
+      "label": "Right stick deadzone",
+      "group": "Controls",
+      "choices": [
+        {
+          "label": "0%",
+          "set": {
+            "hid/right_stick_deadzone": "0.0"
+          }
+        },
+        {
+          "label": "5%",
+          "set": {
+            "hid/right_stick_deadzone": "0.05"
+          }
+        },
+        {
+          "label": "10%",
+          "set": {
+            "hid/right_stick_deadzone": "0.1"
+          }
+        },
+        {
+          "label": "15%",
+          "set": {
+            "hid/right_stick_deadzone": "0.15"
+          }
+        },
+        {
+          "label": "20%",
+          "set": {
+            "hid/right_stick_deadzone": "0.2"
+          }
+        },
+        {
+          "label": "25%",
+          "set": {
+            "hid/right_stick_deadzone": "0.25"
+          }
+        }
+      ],
+      "defaults": {
+        "hid/right_stick_deadzone": "0.0"
+      }
+    },
+    {
+      "id": "left_trigger_deadzone",
+      "label": "Left trigger deadzone",
+      "group": "Controls",
+      "choices": [
+        {
+          "label": "0%",
+          "set": {
+            "cod3_aim/left_trigger_deadzone": "\"0\""
+          }
+        },
+        {
+          "label": "10%",
+          "set": {
+            "cod3_aim/left_trigger_deadzone": "\"10\""
+          }
+        },
+        {
+          "label": "20%",
+          "set": {
+            "cod3_aim/left_trigger_deadzone": "\"20\""
+          }
+        },
+        {
+          "label": "30%",
+          "set": {
+            "cod3_aim/left_trigger_deadzone": "\"30\""
+          }
+        },
+        {
+          "label": "40%",
+          "set": {
+            "cod3_aim/left_trigger_deadzone": "\"40\""
+          }
+        },
+        {
+          "label": "50%",
+          "set": {
+            "cod3_aim/left_trigger_deadzone": "\"50\""
+          }
+        }
+      ],
+      "defaults": {
+        "cod3_aim/left_trigger_deadzone": "\"0\""
+      }
+    },
+    {
+      "id": "right_trigger_deadzone",
+      "label": "Right trigger deadzone",
+      "group": "Controls",
+      "choices": [
+        {
+          "label": "0%",
+          "set": {
+            "cod3_aim/right_trigger_deadzone": "\"0\""
+          }
+        },
+        {
+          "label": "10%",
+          "set": {
+            "cod3_aim/right_trigger_deadzone": "\"10\""
+          }
+        },
+        {
+          "label": "20%",
+          "set": {
+            "cod3_aim/right_trigger_deadzone": "\"20\""
+          }
+        },
+        {
+          "label": "30%",
+          "set": {
+            "cod3_aim/right_trigger_deadzone": "\"30\""
+          }
+        },
+        {
+          "label": "40%",
+          "set": {
+            "cod3_aim/right_trigger_deadzone": "\"40\""
+          }
+        },
+        {
+          "label": "50%",
+          "set": {
+            "cod3_aim/right_trigger_deadzone": "\"50\""
+          }
+        }
+      ],
+      "defaults": {
+        "cod3_aim/right_trigger_deadzone": "\"0\""
+      }
+    },
+    {
+      "id": "aim_curve",
+      "label": "Aim response curve",
+      "group": "Controls",
+      "choices": [
+        {
+          "label": "Standard",
+          "set": {
+            "cod3_aim/curve": "\"standard\""
+          }
+        },
+        {
+          "label": "Precision",
+          "set": {
+            "cod3_aim/curve": "\"precision\""
+          }
+        },
+        {
+          "label": "Dynamic",
+          "set": {
+            "cod3_aim/curve": "\"dynamic\""
+          }
+        }
+      ],
+      "defaults": {
+        "cod3_aim/curve": "\"standard\""
+      }
+    },
+    {
+      "id": "mouse_smoothing",
+      "label": "Mouse smoothing",
+      "group": "Controls",
+      "choices": [
+        {
+          "label": "Off",
+          "set": {
+            "cod3_aim/mouse_smoothing": "false"
+          }
+        },
+        {
+          "label": "On",
+          "set": {
+            "cod3_aim/mouse_smoothing": "true"
+          }
+        }
+      ],
+      "defaults": {
+        "cod3_aim/mouse_smoothing": "false"
+      }
+    },
+    {
+      "id": "mouse_acceleration",
+      "label": "Mouse acceleration",
+      "group": "Controls",
+      "choices": [
+        {
+          "label": "Off",
+          "set": {
+            "cod3_aim/mouse_acceleration": "false"
+          }
+        },
+        {
+          "label": "On",
+          "set": {
+            "cod3_aim/mouse_acceleration": "true"
+          }
+        }
+      ],
+      "defaults": {
+        "cod3_aim/mouse_acceleration": "false"
+      }
+    },
+    {
+      "id": "guide_button",
+      "label": "Guide button",
+      "group": "Controls",
+      "choices": [
+        {
+          "label": "Off",
+          "set": {
+            "hid/guide_button": "false"
+          }
+        },
+        {
+          "label": "On",
+          "set": {
+            "hid/guide_button": "true"
+          }
+        }
+      ],
+      "defaults": {
+        "hid/guide_button": "false"
       }
     }
   ],

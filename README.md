@@ -1,4 +1,4 @@
-<h1 align="center">Call of Duty 3 (2006) Xbox 360 Recompilation (Beta)</h1>
+<h1 align="center">Call of Duty 3 (2006) Xbox 360 Recompilation</h1>
 
 <p align="center">
 <img src="https://github.com/BlashtedPC/Call-of-Duty-3-Xbox-360-Recompilation/blob/main/Call%20of%20Duty%203%20Title%20Image.jpg?raw=true" alt="Call of Duty 3 Title Image" width="200">
@@ -11,7 +11,7 @@
   Follow the Allied breakout from Normandy from American, British, Canadian, and Polish perspectives.
 </p>
 
-<p align="center"><strong>WINDOWS BETA PREVIEW: This README describes the intended Windows beta feature set. The project is still in development, and details and availability may change between builds. Expect bugs, crashes, and performance issues.</strong></p>
+<p align="center"><strong>IN DEVELOPMENT: This README describes the intended Windows feature set. The project is still in development, and details and availability may change between builds. Expect bugs, crashes, and performance issues.</strong></p>
 
 ---
 
@@ -22,7 +22,7 @@
 - Compare scores with friends and see where you rank on the worldwide leaderboards through RexLiveless and RecompLauncher integration.
 - Unlock the original Call of Duty 3 achievements through RexLiveless and RecompLauncher.
 - Open **Social → Recent Players** to find people from recent online matches. In **Games & Apps → Progression**, see your match record, ranked placement when available, achievement progress, and **Total Time Played**. Playtime is displayed in minutes before the first hour, then in hours.
-- **Cross-platform play and cross-saves:** Play together and continue supported saves on compatible platforms as ports become available. This beta is Windows-only and does not connect to Xbox 360 consoles.
+- **Cross-platform play and cross-saves:** Play together and continue supported saves on compatible platforms as ports become available. The first release is Windows-only and does not connect to Xbox 360 consoles.
 - **Streamer Mode** hides private messages, invites, and lobby details. The **OBS overlay** shows only public match information. 
 - **Discord Rich Presence** lets you show when you’re in the menus, fighting through the campaign, or playing a multiplayer match.
 - Take on rotating weekend challenges **Friday, Saturday, and Sunday, from 6 p.m. to midnight local time**. Seasonal challenges run all week and follow the season for your selected hemisphere. Finish multiplayer matches, play the featured mode, or work toward a season-long objective. Weekend rewards include unit emblems and profile badges. Seasonal challenges have larger goals and can unlock an enamel campaign badge and matching nameplate.
@@ -91,7 +91,7 @@ Be sure to check the appropriate in-game menu or multiplayer map selection to se
 
 <p align="center">Your own lawfully acquired Xbox 360 copy of Call of Duty 3, with an already-readable <code>default.xex</code>, the corresponding game files, and the matching <strong>Title Update #3</strong> for your region and media version. Xbox 360 Title ID: <code>415607E1</code>. Title Update #3 files for different disc pressings are not interchangeable.</p>
 
-<p align="center"><strong>Windows:</strong> RecompLauncher (recommended) or the standalone ZIP from <a href="https://github.com/BlashtedPC/Call-of-Duty-3-Xbox-360-Recompilation/releases">Releases</a> when the beta is published.</p>
+<p align="center"><strong>Windows:</strong> RecompLauncher (recommended) or the standalone ZIP from <a href="https://github.com/BlashtedPC/Call-of-Duty-3-Xbox-360-Recompilation/releases">Releases</a> when the first release is published.</p>
 
 <p align="center">ISO and SVOD are intended as game-data sources. Check the build notes for supported formats and provide the already-readable executable requested by setup; the game image is not a substitute for that input.</p>
 
@@ -102,7 +102,7 @@ Be sure to check the appropriate in-game menu or multiplayer map selection to se
 <h1 align="center">Recommended Installation via RecompLauncher</h1>
 
 <p align="center">
-When the beta is available in the catalog, search for <strong>Call of Duty 3 (Xbox 360)</strong> in RecompLauncher. Select <strong>Install → Easy Setup</strong>, then choose the required files listed above. Copy Verification checks that the game input matches the setup requirements. Setup reuses compatible tools already installed and prompts if it needs to install missing tools. The first build may take several minutes.
+When the game is available in the catalog, search for <strong>Call of Duty 3 (Xbox 360)</strong> in RecompLauncher. Select <strong>Install → Easy Setup</strong>, then choose the required files listed above. Copy Verification checks that the game input matches the setup requirements. Setup reuses compatible tools already installed and prompts if it needs to install missing tools. The first build may take several minutes.
 </p>
 
 <p align="center"><a href="https://recomplauncher.com/game/call-of-duty-3-xbox-360-recompilation"><strong>View Call of Duty 3 on RecompLauncher</strong></a></p>
@@ -139,6 +139,10 @@ If you encounter any issues or bugs, please raise an issue on the Issues tab wit
 
 <p align="center">
 This is an independent, noncommercial, fan-made research project created with the help of AI tools. It is not affiliated with or endorsed by Microsoft Corporation, Xbox, Treyarch, or Activision, and it is not endorsed by the ReXGlue, RexLiveless, XexTool, or RecompLauncher teams. This independent fan project is not affiliated with or endorsed by the developers or maintainers of the third-party tools it uses, including CMake, Ninja, LLVM/Clang, and Microsoft’s Visual Studio Build Tools and Windows SDK. All trademarks are property of their respective owners.
+</p>
+
+<p align="center">
+The RexLiveless Guide is an original recreation inspired by the Xbox 360 Guide. Nothing in it was extracted from Microsoft's software. Some of its artwork and its font come from other creators, who are credited in the project's notices. Xbox, Xbox 360 and related names and designs belong to Microsoft, and no ownership of them is claimed.
 </p>
 
 <p align="center">

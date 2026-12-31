@@ -23,7 +23,7 @@
 - Unlock the original Call of Duty 3 achievements through RexLiveless and RecompLauncher.
 - Open **Social → Recent Players** to find people from recent online matches. In **Games & Apps → Progression**, see your match record, ranked placement when available, achievement progress, and **Total Time Played**. Playtime is displayed in minutes before the first hour, then in hours.
 - **Cross-platform play and cross-saves:** Play together and continue supported saves on compatible platforms as ports become available. The first release is Windows-only and does not connect to Xbox 360 consoles.
-- **Streamer Mode** hides private messages, invites, and lobby details. The **OBS overlay** shows only public match information. 
+- **Hide Notifications** (off by default) hides message, invite and friend request pop-ups.
 - **Discord Rich Presence** lets you show when you’re in the menus, fighting through the campaign, or playing a multiplayer match.
 - Take on rotating weekend challenges **Friday, Saturday, and Sunday, from 6 p.m. to midnight local time**. Seasonal challenges run all week and follow the season for your selected hemisphere. Finish multiplayer matches, play the featured mode, or work toward a season-long objective. Weekend rewards include unit emblems and profile badges. Seasonal challenges have larger goals and can unlock an enamel campaign badge and matching nameplate.
 - Progress from level 1 to 100 and show your level next to your name in multiplayer lobbies.

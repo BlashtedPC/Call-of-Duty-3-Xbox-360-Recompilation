@@ -25,6 +25,8 @@
 - **Cross-platform play and cross-saves:** Play together and continue supported saves on compatible platforms as ports become available. The first release is Windows-only and does not connect to Xbox 360 consoles.
 - **Hide Notifications** (off by default) hides message, invite and friend request pop-ups.
 - **Window mode, monitor and intro skip:** play fullscreen, borderless or windowed on the monitor you choose, and optionally skip the opening videos.
+- **High refresh rates:** choose 60, 90, 120, 144, 165 or 240 Hz. How close the game gets depends on your PC.
+- **Ultrawide and 4:3 screens** show the whole 16:9 picture with black bars, never stretched.
 - **Controller and mouse tuning:** left and right stick and trigger deadzones, an aim response curve (Standard, Precision or Dynamic), and optional mouse smoothing and acceleration. The defaults feel like the original game.
 - **Discord Rich Presence** lets you show when you’re in the menus, fighting through the campaign, or playing a multiplayer match.
 - Take on rotating weekend challenges **Friday, Saturday, and Sunday, from 6 p.m. to midnight local time**. Seasonal challenges run all week and follow the season for your selected hemisphere. Finish multiplayer matches, play the featured mode, or work toward a season-long objective. Weekend rewards include unit emblems and profile badges. Seasonal challenges have larger goals and can unlock an enamel campaign badge and matching nameplate.

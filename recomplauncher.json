@@ -195,7 +195,7 @@
           }
         },
         {
-          "label": "mr",
+          "label": "Hindi",
           "set": {
             "cod3/language": "\"hi\""
           }
@@ -544,6 +544,52 @@
       ],
       "defaults": {
         "cod3/skip_intro": "false"
+      }
+    },
+    {
+      "id": "refresh_rate",
+      "label": "Refresh rate",
+      "group": "Display",
+      "choices": [
+        {
+          "label": "60 Hz",
+          "set": {
+            "ui/video_mode_refresh_rate": "60"
+          }
+        },
+        {
+          "label": "90 Hz",
+          "set": {
+            "ui/video_mode_refresh_rate": "90"
+          }
+        },
+        {
+          "label": "120 Hz",
+          "set": {
+            "ui/video_mode_refresh_rate": "120"
+          }
+        },
+        {
+          "label": "144 Hz",
+          "set": {
+            "ui/video_mode_refresh_rate": "144"
+          }
+        },
+        {
+          "label": "165 Hz",
+          "set": {
+            "ui/video_mode_refresh_rate": "165"
+          }
+        },
+        {
+          "label": "240 Hz",
+          "set": {
+            "ui/video_mode_refresh_rate": "240"
+          }
+        }
+      ],
+      "defaults": {
+        "ui/video_mode_refresh_rate": "60"
       }
     },
     {

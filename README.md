@@ -24,6 +24,9 @@
 - Open **Social → Recent Players** to find people from recent online matches. In **Games & Apps → Progression**, see your match record, ranked placement when available, achievement progress, and **Total Time Played**. Playtime is displayed in minutes before the first hour, then in hours.
 - **Cross-platform play and cross-saves:** Play together and continue supported saves on compatible platforms as ports become available. The first release is Windows-only and does not connect to Xbox 360 consoles.
 - **Hide Notifications** (off by default) hides message, invite and friend request pop-ups.
+- **In-game voice chat**: clear 48 kHz voice (Opus), echo cancellation, noise suppression and automatic volume, with a speaker icon on whoever is talking. Push-to-talk or Open Microphone, friends-only, volume and per-player mute.
+- **Cross-game invites**: accept an invite from another RexLiveless recompilation you have installed and jump straight into that game.
+- **Player profiles**: **Invite to Game** and **Invite to Party**, **Compare Achievements** side by side, and your own **Gamer Zone**. **View Friends** is on each card too, though RexLiveless cannot list another player's friends yet, and party chat is not supported yet.
 - **Window mode, monitor and intro skip:** play fullscreen, borderless or windowed on the monitor you choose, and optionally skip the opening videos.
 - **High refresh rates:** choose 60, 90, 120, 144, 165 or 240 Hz. How close the game gets depends on your PC.
 - **Ultrawide and 4:3 screens** show the whole 16:9 picture with black bars, never stretched.
@@ -38,7 +41,7 @@
 
 - Bring your original Call of Duty 3 Xbox 360 DLC, including the Valor Map Pack, the Bravo Map Pack, and the free Champs bonus map, to play all 11 additional multiplayer maps natively on PC. See **Official Xbox 360 DLC** below for installation.
 - Drop compatible DLC and mods into `DLC/Mods` and find them under **RexLiveless Guide → Games & Apps → Download Content**. In RecompLauncher or standalone **Game Settings**, click **Open DLC/Mods Folder** to open the correct location for your install.
-- Preview and equip unlocked badges, emblems, nameplates, and an optional country flag in the Guide’s **Cosmetics** menu. Other players can see equipped profile cosmetics in compatible online lobbies. Turn off **Show Cosmetics** in RecompLauncher or standalone **Game Settings** to restore the original look without losing your unlocks.
+- Preview and equip unlocked badges, emblems, nameplates, and an optional country flag in the Guide’s **Cosmetics** menu. Other players can see equipped profile cosmetics in compatible online lobbies. Turn off **Show Cosmetics** in RecompLauncher or standalone **Game Settings** to restore the original look without losing your unlocks. In the flag list the United States, Canada and the United Kingdom come first, and you can search by country.
 - Bring your own soundtrack to menus and gameplay. Drop WAV tracks into <code>Music</code>, or create one folder per playlist under <code>Music/Playlists</code>. Open **RexLiveless Guide → Settings → Custom Music** to pick a track, play a playlist, or shuffle. Choose **Off** to restore the original music. Custom music is separate from sound effects and dialogue.
 
 <h2 align="center">Controls, Accessibility, VR, and Graphics</h2>

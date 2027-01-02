@@ -96,11 +96,11 @@ Be sure to check the appropriate in-game menu or multiplayer map selection to se
 
 <p align="center"><strong>What you need to install</strong></p>
 
-<p align="center">Your own lawfully acquired Xbox 360 copy of Call of Duty 3, with an already-readable <code>default.xex</code>, the corresponding game files, and the matching <strong>Title Update #3</strong> for your region and media version. Xbox 360 Title ID: <code>415607E1</code>. Title Update #3 files for different disc pressings are not interchangeable.</p>
+<p align="center">Your own lawfully acquired Xbox 360 disc of Call of Duty 3 and its <strong>Title Update #3</strong>. Xbox 360 Title ID: <code>415607E1</code>. <strong>Supported disc:</strong> media ID <code>2E07093A</code> with the Title Update #3 made for it. Other pressings are not supported yet, and title updates for different pressings are not interchangeable.</p>
 
 <p align="center"><strong>Windows:</strong> RecompLauncher (recommended) or the standalone ZIP from <a href="https://github.com/BlashtedPC/Call-of-Duty-3-Xbox-360-Recompilation/releases">Releases</a> when the first release is published.</p>
 
-<p align="center">ISO and SVOD are intended as game-data sources. Check the build notes for supported formats and provide the already-readable executable requested by setup; the game image is not a substitute for that input.</p>
+<p align="center">ISO and SVOD are intended as game-data sources. Setup reads the game programs from your own copy; you do not need to decrypt anything yourself.</p>
 
 <p align="center"><em>Support for macOS, iOS, and Roku is not planned. I'm focusing on platforms that give players more freedom to build, install, and run Call of Duty 3 on their own terms, not platforms that restrict your technical freedoms.</em></p>
 
